@@ -13,14 +13,13 @@
 </p>
 
 <p align="center">
-  <img alt="License" src="https://img.shields.io/static/v1?label=license&message=Closed--Source&labelColor=333333&color=666666" />
   <img alt="Architecture" src="https://img.shields.io/static/v1?label=architecture&message=Local--First&labelColor=333333&color=666666" />
   <img alt="Org" src="https://img.shields.io/static/v1?label=org&message=AlphaFDE&labelColor=333333&color=666666" />
 </p>
 
 ---
 
-> **Closed-Source Product Showcase**: This repository is a public product showcase for **Alpha-Nexus**, a closed-source commercial product maintained privately by [AlphaFDE (Alpha Frontier Deployment Engineering)](https://github.com/Alpha-FDE). No proprietary business source code is published here.
+> **Overview**: **Alpha-Nexus** is built and maintained by [AlphaFDE (Alpha Frontier Deployment Engineering)](https://github.com/Alpha-FDE), offering local-first deployment and custom enterprise delivery for new media, e-commerce, and cross-border teams.
 
 ![Alpha-Nexus Workspace UI](assets/preview.png)
 
