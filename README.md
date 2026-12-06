@@ -13,14 +13,13 @@
 </p>
 
 <p align="center">
-  <img alt="License" src="https://img.shields.io/static/v1?label=license&message=Closed--Source&labelColor=333333&color=666666" />
   <img alt="Architecture" src="https://img.shields.io/static/v1?label=architecture&message=Local--First&labelColor=333333&color=666666" />
   <img alt="Org" src="https://img.shields.io/static/v1?label=org&message=AlphaFDE&labelColor=333333&color=666666" />
 </p>
 
 ---
 
-> **闭源商业产品说明**：本仓库为 **Alpha-Nexus** 闭源商业产品的公开展示与技术说明页，核心源码由 [AlphaFDE（阿尔法前沿部署服务）](https://github.com/Alpha-FDE) 私有维护，本仓库不包含业务源代码。
+> **产品说明**：**Alpha-Nexus** 由 [AlphaFDE（阿尔法前沿部署服务）](https://github.com/Alpha-FDE) 打造与维护，面向新媒体、电商与出海团队提供本地优先部署及企业定制化交付服务。
 
 ![Alpha-Nexus 产品控制台界面](assets/preview.png)
 
